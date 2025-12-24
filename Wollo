@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="am" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dessie Express - ውቢቷ ደሴ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans Ethiopic', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1585208798174-6cedd78e0198?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+        header h1 { font-size: 3.5em; margin: 0; text-shadow: 2px 2px 5px rgba(0,0,0,0.7); }
+        header p { font-size: 1.4em; margin-top: 10px; }
+        nav {
+            background: #0066cc;
+            padding: 15px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        nav a:hover { color: #ffd700; }
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .section {
+            margin-bottom: 60px;
+            text-align: center;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Dessie Express</h1>
+        <p>ውቢቷ ደሴ • የፍቅር ሀገር • የወሎዬዎች መናገሻ 🚀</p>
+    </header>
+
+    <nav>
+        <a href="#home">መነሻ</a>
+        <a href="#about">ስለ ደሴ</a>
+        <a href="#gallery">ፎቶግራፎች</a>
+        <a href="#contact">አግኙን</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="section" id="about">
+            <h2>ስለ ደሴ ከተማ</h2>
+            <p>ደሴ በአማራ ክልል ደቡብ ወሎ ዞን ዋና ከተማ ናት። ታሪካዊ፣ ባህላዊና ተራማጅ ከተማ ስትሆን የወሎ ህዝቦች የፍቅርና የአንድነት ምልክት ነች።</p>
+            <p>ይህ ድረ-ገጽ የደሴ Express ፌስቡክ ፔጅ አጋር ነው። የቅርብ ዜናዎች፣ ፎቶዎችና ታሪኮችን እዚህ ታገኛላችሁ!</p>
+        </div>
+
+        <div class="section" id="gallery">
+            <h2>የደሴ ውበቶች</h2>
+            <div class="gallery">
+                <!-- እዚህ የደሴ ፎቶዎችን መቀየር ትችላለህ -->
+                <img src="https://images.unsplash.com/photo-1585208798174-6cedd78e0198?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="ደሴ ከተማ">
+                <img src="https://via.placeholder.com/800x500?text=ደሴ+ተራሮች" alt="ተራሮች">
+                <img src="https://via.placeholder.com/800x500?text=የደሴ+ገበያ" alt="ገበያ">
+            </div>
+        </div>
+
+        <div class="section" id="contact">
+            <h2>አግኙን</h2>
+            <p>በፌስቡክ በኩል ያነጋግሩን → <a href="https://www.facebook.com/DessieExpress/" style="color:#0066cc; font-weight:bold;">Dessie Express</a></p>
+            <p>ስልክ፡ +251 91 289 9745</p>
+            <p>ኢሜል፡ habibmoh463@yahoo.com</p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 Dessie Express • ሁሉም መብቶች የተጠበቁ ናቸው</p>
+    </footer>
+
+</body>
+</html>
